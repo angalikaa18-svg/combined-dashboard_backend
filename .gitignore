@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+
+rcconfigenv*
+*.sqlite
+node_modules/
+dist/

@@ -1,0 +1,1157 @@
+2026-12-07 12:32:24 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 12:32:44 [warn]: Redis unavailable (retrying quietly in background) {"code":"ECONNREFUSED"}
+2026-12-07 12:32:44 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 12:32:44 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 12:32:55 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 12:32:55 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 12:32:55 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 12:32:55 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 12:32:55 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 12:32:55 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 12:32:55 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 12:32:55 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 12:32:55 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 12:32:55 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 12:32:55 [warn]: Orchestration bridge running in offline mode (Redis unavailable)
+2026-12-07 12:32:55 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 12:32:55 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 12:32:55 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 12:59:37 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 12:59:48 [warn]: Redis unavailable (retrying quietly in background) {"code":"ECONNREFUSED"}
+2026-12-07 12:59:49 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 12:59:49 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 13:00:00 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 13:00:00 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 13:00:00 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 13:00:00 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 13:00:00 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 13:00:00 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 13:00:00 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 13:00:00 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 13:00:00 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 13:00:00 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 13:00:00 [warn]: Orchestration bridge running in offline mode (Redis unavailable)
+2026-12-07 13:00:00 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 13:00:00 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 13:00:01 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 13:00:06 [warn]: Insufficient permissions for this operation {"path":"/api/smm/superadmin/stats"}
+2026-12-07 13:03:16 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 13:03:22 [warn]: Redis unavailable (retrying quietly in background) {"code":"ECONNREFUSED"}
+2026-12-07 13:03:22 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 13:03:22 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 13:03:34 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 13:03:34 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 13:03:34 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 13:03:34 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 13:03:34 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 13:03:34 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 13:03:34 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 13:03:34 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 13:03:34 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 13:03:34 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 13:03:34 [warn]: Orchestration bridge running in offline mode (Redis unavailable)
+2026-12-07 13:03:34 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 13:03:34 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 13:03:34 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 14:19:32 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 14:19:37 [warn]: Redis unavailable (retrying quietly in background) {"code":"ECONNREFUSED"}
+2026-12-07 14:19:37 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 14:19:37 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 14:19:47 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 14:19:47 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 14:19:47 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 14:19:47 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 14:19:47 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 14:19:47 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 14:19:47 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 14:19:47 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 14:19:47 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 14:19:47 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 14:19:47 [warn]: Orchestration bridge running in offline mode (Redis unavailable)
+2026-12-07 14:19:47 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 14:19:47 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 14:19:47 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 14:20:29 [info]: Socket connected: lP7wKxzOoHVc2YhZAAAC
+2026-12-07 14:20:53 [info]: Socket disconnected: lP7wKxzOoHVc2YhZAAAC
+2026-12-07 14:20:53 [info]: Socket connected: Sk6rkM7-6Z7NTxNhAAAF
+2026-12-07 14:24:50 [error]: Error
+    at Query.run (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\mysql\query.js:46:25)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\sequelize.js:650:28
+    at async MySQLQueryInterface.insert (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\abstract\query-interface.js:795:21)
+    at async ScheduledPost.save (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:4154:35)
+    at async ScheduledPost.create (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:2305:12)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmPublishingScheduler.routes.ts:48:18
+2026-12-07 14:24:53 [error]: Error
+    at Query.run (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\mysql\query.js:46:25)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\sequelize.js:650:28
+    at async MySQLQueryInterface.insert (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\abstract\query-interface.js:795:21)
+    at async ScheduledPost.save (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:4154:35)
+    at async ScheduledPost.create (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:2305:12)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmPublishingScheduler.routes.ts:48:18
+2026-12-07 14:24:57 [error]: Error
+    at Query.run (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\mysql\query.js:46:25)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\sequelize.js:650:28
+    at async MySQLQueryInterface.insert (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\abstract\query-interface.js:795:21)
+    at async ScheduledPost.save (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:4154:35)
+    at async ScheduledPost.create (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:2305:12)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmPublishingScheduler.routes.ts:48:18
+2026-12-07 14:34:30 [info]: Socket disconnected: Sk6rkM7-6Z7NTxNhAAAF
+2026-12-07 14:34:30 [info]: Socket connected: 0gWqkTWGZJAYzThCAAAH
+2026-12-07 14:39:39 [info]: Socket disconnected: 0gWqkTWGZJAYzThCAAAH
+2026-12-07 14:39:40 [info]: Socket connected: GcAXxDMs4Sv7CuucAAAK
+2026-12-07 14:40:24 [warn]: Missing or invalid authorization header {"path":"/api/smm/generations/ai/health"}
+2026-12-07 14:41:03 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 14:41:20 [warn]: Redis unavailable (retrying quietly in background) {"code":"ECONNREFUSED"}
+2026-12-07 14:41:20 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 14:41:20 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 14:41:31 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 14:41:32 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 14:41:32 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 14:41:32 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 14:41:32 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 14:41:32 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 14:41:32 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 14:41:32 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 14:41:32 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 14:41:32 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 14:41:32 [warn]: Orchestration bridge running in offline mode (Redis unavailable)
+2026-12-07 14:41:32 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 14:41:32 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 14:41:32 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 14:43:07 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 14:43:11 [warn]: Redis unavailable (retrying quietly in background) {"code":"ECONNREFUSED"}
+2026-12-07 14:43:11 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 14:43:11 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 14:43:21 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 14:43:21 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 14:43:21 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 14:43:21 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 14:43:21 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 14:43:21 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 14:43:21 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 14:43:21 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 14:43:21 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 14:43:21 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 14:43:21 [warn]: Orchestration bridge running in offline mode (Redis unavailable)
+2026-12-07 14:43:21 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 14:43:21 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 14:43:22 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 14:43:50 [info]: Socket connected: g6_e9-RnLGsZzZUsAAAC
+2026-12-07 14:44:21 [info]: Socket disconnected: g6_e9-RnLGsZzZUsAAAC
+2026-12-07 14:44:21 [info]: Socket connected: QyQkgWiLY9oM4bv1AAAE
+2026-12-07 14:44:24 [info]: Socket disconnected: QyQkgWiLY9oM4bv1AAAE
+2026-12-07 14:45:37 [error]: Error
+    at Query.run (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\mysql\query.js:46:25)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\sequelize.js:650:28
+    at async MySQLQueryInterface.insert (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\dialects\abstract\query-interface.js:795:21)
+    at async ScheduledPost.save (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:4154:35)
+    at async ScheduledPost.create (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\sequelize\src\model.js:2305:12)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmPublishingScheduler.routes.ts:84:18
+2026-12-07 14:46:51 [info]: Socket connected: gZ5zbnYFF7om9d-4AAAH
+2026-12-07 14:46:52 [info]: Socket disconnected: gZ5zbnYFF7om9d-4AAAH
+2026-12-07 14:47:09 [info]: Socket connected: tOS6OK4EO1ye2I7QAAAK
+2026-12-07 14:47:10 [info]: Socket disconnected: tOS6OK4EO1ye2I7QAAAK
+2026-12-07 14:47:17 [info]: Socket connected: wJvHYusxaGkJT-HJAAAN
+2026-12-07 14:47:18 [info]: Socket disconnected: wJvHYusxaGkJT-HJAAAN
+2026-12-07 14:57:51 [info]: Socket connected: WqtvVAg7nfONFY4yAAAP
+2026-12-07 14:58:49 [info]: Socket disconnected: WqtvVAg7nfONFY4yAAAP
+2026-12-07 14:58:50 [info]: Socket connected: 6mBq5KOtTsSu9hk_AAAS
+2026-12-07 15:03:05 [warn]: platform, account_name, and account_id are required {"path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 15:11:05 [warn]: platform, account_name, and account_id are required {"path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 15:11:13 [warn]: platform, account_name, and account_id are required {"path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 15:11:51 [info]: Socket disconnected: 6mBq5KOtTsSu9hk_AAAS
+2026-12-07 15:11:51 [info]: Socket connected: 29Mux6RvhbyXU5OeAAAU
+2026-12-07 15:13:19 [warn]: platform, account_name, and account_id are required {"path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 15:16:21 [warn]: platform, account_name, and account_id are required {"path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 15:16:55 [info]: Socket disconnected: 29Mux6RvhbyXU5OeAAAU
+2026-12-07 15:16:55 [info]: Socket connected: Sqwo7TGNDtoHrXd_AAAW
+2026-12-07 15:16:58 [info]: Socket disconnected: Sqwo7TGNDtoHrXd_AAAW
+2026-12-07 15:25:51 [info]: Socket connected: 52OewdOmh427sHtkAAAY
+2026-12-07 15:30:40 [info]: Socket disconnected: 52OewdOmh427sHtkAAAY
+2026-12-07 15:30:40 [info]: Socket connected: S-uNgQO1lyp1NZnyAAAb
+2026-12-07 15:30:52 [info]: Socket disconnected: S-uNgQO1lyp1NZnyAAAb
+2026-12-07 15:30:52 [info]: Socket connected: I9nV3wrJWqQDCHWHAAAd
+2026-12-07 15:30:53 [info]: Socket disconnected: I9nV3wrJWqQDCHWHAAAd
+2026-12-07 15:38:27 [info]: ✓ Redis connected
+2026-12-07 15:39:51 [info]: Socket connected: rJZQX6LhooA_VHZbAAAf
+2026-12-07 15:41:43 [info]: Socket disconnected: rJZQX6LhooA_VHZbAAAf
+2026-12-07 15:42:58 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 15:43:02 [info]: ✓ Redis connected
+2026-12-07 15:43:02 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 15:43:02 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 15:43:13 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 15:43:13 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 15:43:13 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 15:43:13 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 15:43:13 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 15:43:13 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 15:43:13 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 15:43:13 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 15:43:13 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 15:43:13 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 15:43:13 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 15:43:13 [info]: ✓ Campaign send worker started
+2026-12-07 15:43:13 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 15:43:13 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 15:43:13 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 15:53:51 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 15:53:56 [info]: ✓ Redis connected
+2026-12-07 15:53:56 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 15:53:56 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 15:54:07 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 15:54:07 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 15:54:07 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 15:54:07 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 15:54:07 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 15:54:07 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 15:54:07 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 15:54:07 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 15:54:07 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 15:54:07 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 15:54:07 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 15:54:07 [info]: ✓ Campaign send worker started
+2026-12-07 15:54:07 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 15:54:07 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 15:54:07 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 15:54:35 [info]: Socket connected: l7fiYz0S46dKJsabAAAB
+2026-12-07 15:54:40 [info]: Socket disconnected: l7fiYz0S46dKJsabAAAB
+2026-12-07 15:54:40 [info]: Socket connected: 7RvP64ORMB21I0mzAAAD
+2026-12-07 15:55:36 [info]: Socket disconnected: 7RvP64ORMB21I0mzAAAD
+2026-12-07 15:55:36 [info]: Socket connected: 1Cp7x4t4rAIW8Iv7AAAF
+2026-12-07 15:55:50 [info]: Socket disconnected: 1Cp7x4t4rAIW8Iv7AAAF
+2026-12-07 15:55:51 [info]: Socket connected: gotXSK0mlWvRoYSSAAAH
+2026-12-07 15:56:10 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-07 15:56:10 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-2.5-flash","error":"{\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}"}
+2026-12-07 15:56:10 [error]: ApiError: {"error":{"code":404,"message":"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).","status":"NOT_FOUND"}}
+    at throwErrorIfNotOK (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:14340:30)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:13995:13
+    at async Models.generateContentWithContinuation (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:16411:30)
+    at async Models.generateContent (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:16075:24)
+    at async generateSmmText (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\gemini\smmGemini.service.ts:34:24)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmGenerations.routes.ts:267:20 {"method":"POST","path":"/api/smm/generations/gemini/auto-prompt"}
+2026-12-07 15:56:25 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/98"}
+2026-12-07 15:56:35 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/95"}
+2026-12-07 15:56:38 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/95"}
+2026-12-07 16:25:42 [info]: Socket disconnected: gotXSK0mlWvRoYSSAAAH
+2026-12-07 16:25:43 [info]: Socket connected: A-KuY1S-NnfIqXNEAAAJ
+2026-12-07 16:27:25 [info]: Socket disconnected: A-KuY1S-NnfIqXNEAAAJ
+2026-12-07 16:27:25 [info]: Socket connected: 1HkQokje0ce4Gu_CAAAL
+2026-12-07 16:27:53 [info]: Initializing Sequelize {"dialect":"mysql","host":"localhost","port":3306,"database":"auto_resolution_platform","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 16:27:58 [info]: ✓ Redis connected
+2026-12-07 16:27:58 [info]: ✓ Database "auto_resolution_platform" ready
+2026-12-07 16:27:58 [info]: ✓ Connected to MySQL (localhost:3306/auto_resolution_platform)
+2026-12-07 16:28:09 [info]: ✓ Database schema synchronized {"mode":"fast","tables":40}
+2026-12-07 16:28:09 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 16:28:09 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 16:28:09 [info]: ✓ Connected to SMM MySQL (127.0.0.1:3306/zivvy)
+2026-12-07 16:28:09 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:28:09 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 16:28:09 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 16:28:09 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 16:28:09 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 16:28:09 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 16:28:09 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 16:28:09 [info]: ✓ Campaign send worker started
+2026-12-07 16:28:09 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 16:28:09 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:28:09 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 16:28:13 [warn]: Unsupported social media platform 'linkedin'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 16:28:13 [warn]: Unsupported social media platform 'twitter'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 16:28:13 [warn]: Unsupported social media platform 'pinterest'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 16:28:13 [warn]: Unsupported social media platform 'snapchat'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 16:28:13 [warn]: Unsupported social media platform 'tiktok'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/social-accounts/connect-credentials"}
+2026-12-07 16:37:34 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 16:37:38 [info]: ✓ Redis connected
+2026-12-07 16:37:38 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 16:37:38 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:37:59 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 16:37:59 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 16:37:59 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 16:37:59 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:38:00 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:38:00 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 16:38:00 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 16:38:00 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 16:38:00 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 16:38:00 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 16:38:00 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 16:38:00 [info]: ✓ Campaign send worker started
+2026-12-07 16:38:00 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 16:38:00 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:38:00 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 16:42:10 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 16:42:15 [info]: ✓ Redis connected
+2026-12-07 16:42:15 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 16:42:15 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:42:30 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 16:42:30 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 16:42:30 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 16:42:30 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:42:30 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:42:30 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 16:42:30 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 16:42:30 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 16:42:30 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 16:42:30 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 16:42:30 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 16:42:30 [info]: ✓ Campaign send worker started
+2026-12-07 16:42:30 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 16:42:30 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:42:30 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 16:42:43 [info]: Socket connected: RdGOhzFHsZ_rE6tXAAAB
+2026-12-07 16:44:12 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-07 16:44:12 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-2.5-flash","error":"{\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}"}
+2026-12-07 16:44:12 [error]: ApiError: {"error":{"code":404,"message":"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).","status":"NOT_FOUND"}}
+    at throwErrorIfNotOK (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:14340:30)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:13995:13
+    at async Models.generateContentWithContinuation (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:16411:30)
+    at async Models.generateContent (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:16075:24)
+    at async generateSmmText (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\gemini\smmGemini.service.ts:34:24)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmGenerations.routes.ts:270:20 {"method":"POST","path":"/api/smm/generations/gemini/auto-prompt"}
+2026-12-07 16:45:29 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 16:45:42 [info]: ✓ Redis connected
+2026-12-07 16:45:42 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 16:45:42 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:46:00 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 16:46:01 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 16:46:01 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 16:46:01 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:46:01 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:46:01 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 16:46:01 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 16:46:01 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 16:46:01 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 16:46:01 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 16:46:01 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 16:46:01 [info]: ✓ Campaign send worker started
+2026-12-07 16:46:01 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 16:46:01 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:46:01 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 17:12:49 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 17:12:57 [info]: ✓ Redis connected
+2026-12-07 17:12:57 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 17:12:57 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 17:13:13 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 17:13:13 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 17:13:13 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 17:13:13 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 17:13:13 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 17:13:13 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 17:13:13 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 17:13:13 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 17:13:13 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 17:13:13 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 17:13:13 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 17:13:13 [info]: ✓ Campaign send worker started
+2026-12-07 17:13:13 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 17:13:13 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 17:13:13 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"GET","path":"/api/smm/auth/me"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"GET","path":"/api/smm/analytics/dashboard"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"POST","path":"/api/smm/analytics/sync"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"POST","path":"/api/smm/generations/gemini/auto-prompt"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"POST","path":"/api/smm/scheduler/posts"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"POST","path":"/api/smm/scheduler/posts"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"POST","path":"/api/smm/publishing/instant/999999/999999"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"GET","path":"/api/ar/bots"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"GET","path":"/api/ar/knowledge-base/status"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"GET","path":"/api/smm/superadmin/stats"}
+2026-12-07 17:30:58 [warn]: Invalid or expired token {"method":"GET","path":"/api/admin/stats"}
+2026-12-07 17:34:36 [warn]: Unsupported social media platform 'twitter'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/scheduler/posts"}
+2026-12-07 17:35:05 [warn]: Unsupported social media platform 'twitter'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/scheduler/posts"}
+2026-12-07 17:35:05 [warn]: Content not found {"method":"POST","path":"/api/smm/publishing/instant/999999/999999"}
+2026-12-07 17:37:42 [info]: Socket connected: ntBVtpT_vDK9jdCmAAAB
+2026-12-07 17:44:57 [info]: Socket disconnected: ntBVtpT_vDK9jdCmAAAB
+2026-12-07 17:46:23 [info]: Socket connected: tkGGeJSBqFN5A8YJAAAD
+2026-12-07 17:51:22 [info]: Socket disconnected: tkGGeJSBqFN5A8YJAAAD
+2026-12-07 17:51:38 [info]: Socket connected: t5WkGPvg6gIi9u_TAAAF
+2026-12-07 17:52:10 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-07 17:52:14 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash-lite","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-07 17:52:14 [error]: ApiError: {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+    at throwErrorIfNotOK (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:14340:30)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:13995:13
+    at async Models.generateContentWithContinuation (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:16411:30)
+    at async Models.generateContent (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\node_modules\@google\genai\dist\node\index.cjs:16075:24)
+    at async generateSmmText (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\gemini\smmGemini.service.ts:34:24)
+    at async C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmGenerations.routes.ts:270:20 {"method":"POST","path":"/api/smm/generations/gemini/auto-prompt"}
+2026-12-07 17:52:49 [info]: Socket disconnected: t5WkGPvg6gIi9u_TAAAF
+2026-12-07 17:53:17 [info]: Socket connected: TCqQXIeD6RCyLssbAAAH
+2026-12-07 18:11:11 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 18:11:21 [info]: ✓ Redis connected
+2026-12-07 18:11:21 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 18:11:21 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:11:43 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 18:11:43 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 18:11:43 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 18:11:43 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:11:44 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:11:44 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 18:11:44 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 18:11:44 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 18:11:44 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 18:11:44 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 18:11:44 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 18:11:44 [info]: ✓ Campaign send worker started
+2026-12-07 18:11:44 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 18:11:44 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:11:44 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-07 18:12:30 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 18:12:40 [info]: ✓ Redis connected
+2026-12-07 18:12:40 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 18:12:40 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:13:31 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 18:13:31 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 18:13:31 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 18:13:31 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:13:32 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:13:32 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 18:13:32 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 18:13:32 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 18:13:32 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 18:13:32 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 18:13:32 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 18:13:36 [warn]: Missing or invalid authorization header {"method":"GET","path":"/api/ar/bots"}
+2026-12-07 18:14:11 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 18:14:19 [info]: ✓ Redis connected
+2026-12-07 18:14:19 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 18:14:19 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:14:34 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 18:14:34 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 18:14:34 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 18:14:34 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:14:35 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:14:35 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 18:14:35 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 18:14:35 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 18:14:35 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 18:14:35 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 18:14:35 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 18:22:00 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 18:22:08 [info]: ✓ Redis connected
+2026-12-07 18:22:08 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 18:22:08 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:22:24 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 18:22:24 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 18:22:24 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 18:22:24 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:22:24 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:22:24 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 18:22:24 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 18:22:24 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 18:22:24 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 18:22:24 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 18:22:24 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 18:33:40 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 18:33:40 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 18:33:53 [info]: ✓ Redis connected
+2026-12-07 18:33:53 [info]: ✓ Redis connected
+2026-12-07 18:33:53 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 18:33:53 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 18:33:53 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:33:53 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:33:59 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_661'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_661`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_661'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_661`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_661`;","parameters":{}}}
+2026-12-07 18:34:13 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 18:34:13 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 18:34:13 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 18:34:13 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 18:34:14 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:34:14 [info]: Email poller scheduled every 2 minute(s)
+2026-12-07 18:34:14 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 18:34:14 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 18:34:14 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 18:34:14 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 18:34:14 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 18:34:14 [info]: ✓ Campaign send worker started
+2026-12-07 18:34:14 [info]: ✓ Server started on port 8000 [development]
+2026-12-07 18:34:14 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 18:34:14 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 11:16:06 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 11:16:41 [info]: ✓ Redis connected
+2026-12-08 11:16:41 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 11:16:41 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 11:17:09 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 11:17:09 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 11:17:09 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 11:17:09 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 11:17:09 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 11:17:09 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 11:17:09 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 11:17:09 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 11:17:09 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 11:17:09 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-08 11:17:09 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 11:17:09 [info]: ✓ Campaign send worker started
+2026-12-08 11:17:09 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 11:17:10 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 11:17:10 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 11:25:52 [info]: SIGINT received, shutting down gracefully
+2026-12-08 11:39:31 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 11:39:42 [info]: ✓ Redis connected
+2026-12-08 11:39:43 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 11:39:43 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 11:40:04 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 11:40:04 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 11:40:04 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 11:40:04 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 11:40:04 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 11:40:04 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 11:40:04 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 11:40:04 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 11:40:04 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 11:40:04 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-08 11:40:04 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 11:40:04 [info]: ✓ Campaign send worker started
+2026-12-08 11:40:04 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 11:40:04 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 11:40:04 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 11:40:06 [info]: Socket connected: -hS1SkkWXVTcORQoAAAB
+2026-12-08 11:43:19 [info]: SIGINT received, shutting down gracefully
+2026-12-08 11:59:34 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 11:59:42 [info]: ✓ Redis connected
+2026-12-08 11:59:42 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 11:59:42 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 11:59:57 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 11:59:57 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 11:59:57 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 11:59:57 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 11:59:57 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 11:59:57 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 11:59:57 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 11:59:57 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 11:59:57 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 11:59:57 [info]: SMM scheduled post runner started (every 1 minute)
+2026-12-08 11:59:57 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 11:59:57 [info]: ✓ Campaign send worker started
+2026-12-08 11:59:57 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 11:59:57 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 11:59:57 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 12:00:33 [info]: Socket connected: kjvls-__MdxVbAcQAAAB
+2026-12-08 12:01:47 [info]: Socket disconnected: kjvls-__MdxVbAcQAAAB
+2026-12-08 12:01:47 [info]: Socket connected: zkKU0LJBdv5p9AcuAAAD
+2026-12-08 12:09:27 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 12:09:38 [info]: ✓ Redis connected
+2026-12-08 12:09:38 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 12:09:38 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 12:10:00 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 12:10:00 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 12:10:00 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 12:10:00 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 12:10:00 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 12:10:00 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 12:10:00 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 12:10:00 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 12:10:00 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 12:10:00 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 12:10:00 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 12:10:00 [info]: ✓ Campaign send worker started
+2026-12-08 12:10:00 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 12:10:00 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 12:10:00 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 12:28:47 [info]: Socket connected: Qt1Z51GClwtjkY-UAAAB
+2026-12-08 12:29:11 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 12:29:32 [info]: ✓ Redis connected
+2026-12-08 12:29:32 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 12:29:32 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 12:29:54 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 12:29:54 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 12:29:54 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 12:29:54 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 12:29:54 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 12:29:54 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 12:29:54 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 12:29:54 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 12:29:54 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 12:29:54 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 12:29:54 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 12:31:03 [warn]: Unsupported social media platform 'twitter'. Supported platforms are: instagram, facebook, youtube. {"method":"POST","path":"/api/smm/scheduler/posts"}
+2026-12-08 12:31:55 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/102"}
+2026-12-08 12:31:58 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/102"}
+2026-12-08 12:32:01 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/102"}
+2026-12-08 12:32:03 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/102"}
+2026-12-08 12:36:22 [warn]: Scheduled post not found {"method":"POST","path":"/api/smm/publishing/publish-now/102"}
+2026-12-08 12:39:31 [info]: Socket disconnected: Qt1Z51GClwtjkY-UAAAB
+2026-12-08 12:39:31 [info]: Socket connected: 9RBPbKezlDgR5X4xAAAD
+2026-12-08 12:39:39 [info]: Socket disconnected: 9RBPbKezlDgR5X4xAAAD
+2026-12-08 12:39:39 [info]: Socket connected: ZbG3UE1FNhWmomKbAAAF
+2026-12-08 13:15:56 [info]: SIGINT received, shutting down gracefully
+2026-12-08 13:17:29 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 13:17:58 [info]: ✓ Redis connected
+2026-12-08 13:17:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 13:17:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 13:18:15 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 13:18:15 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 13:18:15 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 13:18:15 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 13:18:16 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 13:18:16 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 13:18:16 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 13:18:16 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 13:18:16 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 13:18:16 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 13:18:16 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 13:18:16 [info]: ✓ Campaign send worker started
+2026-12-08 13:18:16 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 13:18:16 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 13:18:16 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 13:20:02 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"greeting","model":"gemini-3.5-flash-lite","chunksRetrieved":0,"confidenceScore":0.95,"latencyMs":785}
+2026-12-08 13:20:03 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"sales_inquiry","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 13:20:57 [info]: SIGINT received, shutting down gracefully
+2026-12-08 13:27:58 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 13:28:08 [info]: ✓ Redis connected
+2026-12-08 13:28:09 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 13:28:09 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 14:47:28 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 14:47:41 [info]: ✓ Redis connected
+2026-12-08 14:47:41 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 14:47:41 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 14:48:03 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 14:48:03 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 14:48:03 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 14:48:03 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 14:48:03 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 14:48:03 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 14:48:03 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 14:48:03 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 14:48:03 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 14:48:03 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 14:48:03 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 14:48:03 [info]: ✓ Campaign send worker started
+2026-12-08 14:48:03 [info]: ✓ Telegram inbound worker started
+2026-12-08 14:48:03 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 14:48:04 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 14:48:04 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 14:48:31 [warn]: Telegram webhook ignored: bot not found {"botId":"00000000-0000-0000-0000-000000000000"}
+2026-12-08 14:48:31 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721511739}
+2026-12-08 14:48:31 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721511740}
+2026-12-08 14:48:31 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721511741}
+2026-12-08 14:48:32 [info]: Telegram built-in command reply sent {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","command":"start","chatId":5957304355}
+2026-12-08 14:48:32 [info]: Telegram built-in command reply sent {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","command":"help","chatId":5957304355}
+2026-12-08 14:48:15 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 14:48:32 [info]: ✓ Redis connected
+2026-12-08 14:48:32 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 14:48:32 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 14:48:33 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"greeting","model":"gemini-3.5-flash-lite","chunksRetrieved":0,"confidenceScore":0.95,"latencyMs":1163}
+2026-12-08 14:48:34 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":511741}
+2026-12-08 14:48:37 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721511741}
+2026-12-08 14:48:38 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"sales_inquiry","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 14:48:54 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 14:48:54 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 14:48:54 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 14:48:54 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 14:48:54 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 14:48:54 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 14:48:54 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 14:48:54 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 14:48:54 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 14:48:54 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 14:48:54 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 14:49:25 [warn]: Telegram webhook ignored: bot not found {"botId":"00000000-0000-0000-0000-000000000000"}
+2026-12-08 14:49:25 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721565656}
+2026-12-08 14:49:25 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721565657}
+2026-12-08 14:49:25 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721565658}
+2026-12-08 14:49:26 [info]: Telegram built-in command reply sent {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","command":"start","chatId":5957304355}
+2026-12-08 14:49:26 [info]: Telegram built-in command reply sent {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","command":"help","chatId":5957304355}
+2026-12-08 14:49:28 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"sales_inquiry","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 14:49:31 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721565658}
+2026-12-08 14:49:31 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"greeting","model":"gemini-3.5-flash-lite","chunksRetrieved":0,"confidenceScore":0.95,"latencyMs":5834}
+2026-12-08 14:49:32 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":565658}
+2026-12-08 14:49:33 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":1796721565659}
+2026-12-08 14:49:37 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.8,"latencyMs":3961}
+2026-12-08 14:49:38 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":565659}
+2026-12-08 14:49:39 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"need_more_information","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:13:32 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:15:34 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:15:58 [info]: ✓ Redis connected
+2026-12-08 15:15:34 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:15:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:15:34 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:15:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:15:58 [info]: ✓ Redis connected
+2026-12-08 15:15:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:15:58 [info]: ✓ Redis connected
+2026-12-08 15:15:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:15:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:15:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:16:07 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeUnknownConstraintError","parent":{"sql":"","name":"","message":""},"original":{"sql":"","name":"","message":""},"sql":"","parameters":{},"constraint":"users_ibfk_697","table":"users"}}
+2026-12-08 15:16:08 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_697'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_697`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_697'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_697`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_697`;","parameters":{}}}
+2026-12-08 15:16:25 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 15:16:25 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 15:16:25 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 15:16:25 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:16:26 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 15:16:26 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 15:16:26 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 15:16:26 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 15:16:26 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 15:16:26 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 15:16:26 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 15:16:26 [info]: ✓ Campaign send worker started
+2026-12-08 15:16:26 [info]: ✓ Telegram inbound worker started
+2026-12-08 15:16:26 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 15:16:26 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 15:16:26 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 15:16:29 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3776,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:30 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3778,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:30 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3779,"reason":"precedence:bulk"}
+2026-12-08 15:16:31 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3782,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:31 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3783,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:32 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3784,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:33 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3785,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:35 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3786,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:36 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3788,"reason":"system-or-noreply-sender"}
+2026-12-08 15:16:37 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":6}
+2026-12-08 15:16:38 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"13a05835-d0c3-4c3c-9352-188c12934e89","intent":"spam","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:16:42 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.69,"latencyMs":5191}
+2026-12-08 15:16:45 [info]: Conversation escalated to human agent {"conversationId":"13a05835-d0c3-4c3c-9352-188c12934e89"}
+2026-12-08 15:16:45 [info]: Workflow triggered {"workflowId":"8e622fa3-c8f5-439e-996b-72be4e3d75df","trigger":"low_confidence"}
+2026-12-08 15:16:45 [warn]: Unknown workflow action type {"type":"escalate_to_agent"}
+2026-12-08 15:16:50 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"c0f62529-dca6-4352-84f8-24435af79497","intent":"spam","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:16:51 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.69,"latencyMs":5514}
+2026-12-08 15:16:54 [info]: Conversation escalated to human agent {"conversationId":"c0f62529-dca6-4352-84f8-24435af79497"}
+2026-12-08 15:16:54 [info]: Workflow triggered {"workflowId":"8e622fa3-c8f5-439e-996b-72be4e3d75df","trigger":"low_confidence"}
+2026-12-08 15:16:54 [warn]: Unknown workflow action type {"type":"escalate_to_agent"}
+2026-12-08 15:16:55 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.69,"latencyMs":1103}
+2026-12-08 15:16:57 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"c0f62529-dca6-4352-84f8-24435af79497","intent":"spam","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:16:58 [info]: Conversation escalated to human agent {"conversationId":"c0f62529-dca6-4352-84f8-24435af79497"}
+2026-12-08 15:16:58 [info]: Workflow triggered {"workflowId":"8e622fa3-c8f5-439e-996b-72be4e3d75df","trigger":"low_confidence"}
+2026-12-08 15:16:58 [warn]: Unknown workflow action type {"type":"escalate_to_agent"}
+2026-12-08 15:17:02 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"13a05835-d0c3-4c3c-9352-188c12934e89","intent":"spam","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:17:02 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.69,"latencyMs":3762}
+2026-12-08 15:17:05 [info]: Conversation escalated to human agent {"conversationId":"13a05835-d0c3-4c3c-9352-188c12934e89"}
+2026-12-08 15:17:05 [info]: Workflow triggered {"workflowId":"8e622fa3-c8f5-439e-996b-72be4e3d75df","trigger":"low_confidence"}
+2026-12-08 15:17:05 [warn]: Unknown workflow action type {"type":"escalate_to_agent"}
+2026-12-08 15:17:07 [error]: Gemini chat completion request failed {"model":"gemini-3.5-flash-lite","status":429,"error":"{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 52.091545857s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.5-flash-lite\",\"location\":\"global\"},\"quotaValue\":\"15\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"52s\"}]}}"}
+2026-12-08 15:17:07 [error]: Gemini chat completion request failed {"model":"gemini-3.5-flash-lite","status":429,"error":"{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 51.895080184s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.5-flash-lite\"},\"quotaValue\":\"15\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"51s\"}]}}"}
+2026-12-08 15:17:08 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"0bfffe06-234f-4ea7-880d-7cef60dc4e7b","intent":"sales_inquiry","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:17:31 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:17:56 [info]: ✓ Redis connected
+2026-12-08 15:17:56 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:17:31 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:17:56 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:17:56 [info]: ✓ Redis connected
+2026-12-08 15:17:56 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:17:56 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:17:32 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:17:57 [info]: ✓ Redis connected
+2026-12-08 15:17:57 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:17:57 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:18:03 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_LOCK_DEADLOCK","errno":1213,"sqlState":"40001","sqlMessage":"Deadlock found when trying to get lock; try restarting transaction","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_701`;"},"original":{"code":"ER_LOCK_DEADLOCK","errno":1213,"sqlState":"40001","sqlMessage":"Deadlock found when trying to get lock; try restarting transaction","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_701`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_701`;","parameters":{}}}
+2026-12-08 15:18:03 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_LOCK_DEADLOCK","errno":1213,"sqlState":"40001","sqlMessage":"Deadlock found when trying to get lock; try restarting transaction","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_701`;"},"original":{"code":"ER_LOCK_DEADLOCK","errno":1213,"sqlState":"40001","sqlMessage":"Deadlock found when trying to get lock; try restarting transaction","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_701`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_701`;","parameters":{}}}
+2026-12-08 15:18:20 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 15:18:20 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 15:18:20 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 15:18:20 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:18:20 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 15:18:20 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 15:18:20 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 15:18:20 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 15:18:20 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 15:18:20 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 15:18:20 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 15:18:20 [info]: ✓ Campaign send worker started
+2026-12-08 15:18:20 [info]: ✓ Telegram inbound worker started
+2026-12-08 15:18:20 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 15:18:20 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 15:18:20 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 15:18:24 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3791,"reason":"system-or-noreply-sender"}
+2026-12-08 15:18:24 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3792,"reason":"system-or-noreply-sender"}
+2026-12-08 15:18:25 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3793,"reason":"system-or-noreply-sender"}
+2026-12-08 15:18:25 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3794,"reason":"system-or-noreply-sender"}
+2026-12-08 15:18:26 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3795,"reason":"system-or-noreply-sender"}
+2026-12-08 15:18:26 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3796,"reason":"system-or-noreply-sender"}
+2026-12-08 15:18:26 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:18:34 [info]: Socket connected: pPg5yQkvza81zqVlAAAB
+2026-12-08 15:18:49 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-08 15:20:06 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:20:41 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257201}
+2026-12-08 15:20:44 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"need_more_information","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:20:46 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"greeting","model":"gemini-3.5-flash-lite","chunksRetrieved":0,"confidenceScore":0.95,"latencyMs":4384}
+2026-12-08 15:20:47 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":12}
+2026-12-08 15:21:21 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257202}
+2026-12-08 15:21:22 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"need_more_information","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:21:23 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.79,"latencyMs":2267}
+2026-12-08 15:21:24 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":14}
+2026-12-08 15:21:43 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257203}
+2026-12-08 15:21:47 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.78,"latencyMs":3857}
+2026-12-08 15:21:48 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":16}
+2026-12-08 15:21:48 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"need_more_information","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 15:22:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:24:04 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3797,"reason":"self-email"}
+2026-12-08 15:24:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:26:09 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:28:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:30:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:32:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:34:11 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:42:00 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:44:09 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:46:32 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:46:58 [info]: ✓ Redis connected
+2026-12-08 15:46:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:46:32 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:46:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:46:32 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 15:46:58 [info]: ✓ Redis connected
+2026-12-08 15:46:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:46:58 [info]: ✓ Redis connected
+2026-12-08 15:46:58 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 15:46:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:46:58 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:47:09 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_705'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_705`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_705'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_705`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_705`;","parameters":{}}}
+2026-12-08 15:47:11 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_705'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_705`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_705'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_705`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_705`;","parameters":{}}}
+2026-12-08 15:47:31 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 15:47:32 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 15:47:32 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 15:47:32 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 15:47:32 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 15:47:32 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 15:47:32 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 15:47:32 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 15:47:32 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 15:47:32 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 15:47:32 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 15:47:32 [info]: ✓ Campaign send worker started
+2026-12-08 15:47:32 [info]: ✓ Telegram inbound worker started
+2026-12-08 15:47:32 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 15:47:32 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 15:47:32 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 15:47:37 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:47:43 [info]: Socket connected: 3lotPxLuUsuVCiUKAAAB
+2026-12-08 15:48:06 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:48:56 [info]: Socket disconnected: 3lotPxLuUsuVCiUKAAAB
+2026-12-08 15:48:56 [info]: Socket connected: YGKS7FIbr6SuZNwSAAAD
+2026-12-08 15:50:00 [info]: Platform email not configured — logging instead of sending {"to":"niv@gmail.com","subject":"A conversation is waiting on a reply","text":"A customer conversation has had no agent response in over 30 minutes."}
+2026-12-08 15:50:00 [info]: Follow-up rule fired for stale escalation {"conversationId":"13a05835-d0c3-4c3c-9352-188c12934e89"}
+2026-12-08 15:50:00 [info]: Platform email not configured — logging instead of sending {"to":"niv@gmail.com","subject":"A conversation is waiting on a reply","text":"A customer conversation has had no agent response in over 30 minutes."}
+2026-12-08 15:50:00 [info]: Follow-up rule fired for stale escalation {"conversationId":"c0f62529-dca6-4352-84f8-24435af79497"}
+2026-12-08 15:50:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:52:05 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3798,"reason":"self-email"}
+2026-12-08 15:52:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:54:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:56:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:58:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 15:59:12 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:00:37 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:01:25 [info]: ✓ Redis connected
+2026-12-08 16:00:37 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:00:37 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:01:25 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:01:25 [info]: ✓ Redis connected
+2026-12-08 16:01:25 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:01:25 [info]: ✓ Redis connected
+2026-12-08 16:01:25 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:01:25 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:01:25 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:01:25 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:01:33 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_709'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_709`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_709'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_709`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_709`;","parameters":{}}}
+2026-12-08 16:01:33 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_709'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_709`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_709'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_709`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_709`;","parameters":{}}}
+2026-12-08 16:01:50 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 16:01:50 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 16:01:50 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 16:01:50 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:01:50 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:01:50 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 16:01:50 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 16:01:50 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 16:01:50 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 16:01:50 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 16:01:50 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 16:01:50 [info]: ✓ Campaign send worker started
+2026-12-08 16:01:50 [info]: ✓ Telegram inbound worker started
+2026-12-08 16:01:50 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 16:01:50 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:01:51 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 16:01:55 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":1}
+2026-12-08 16:01:56 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"greeting","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.76,"latencyMs":1302}
+2026-12-08 16:01:59 [info]: Ingested inbound email {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","count":1}
+2026-12-08 16:02:01 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"a8eedf1e-5fb0-4994-bf2c-8f3364f7185f","intent":"spam","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 16:02:12 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:03:48 [info]: Socket connected: m6isMuSyKI-qcEF0AAAB
+2026-12-08 16:04:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:06:08 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:08:06 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:10:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:13:36 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:14:00 [info]: ✓ Redis connected
+2026-12-08 16:13:36 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:13:36 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:14:00 [info]: ✓ Redis connected
+2026-12-08 16:14:00 [info]: ✓ Redis connected
+2026-12-08 16:14:00 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:14:00 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:14:00 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:14:00 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:14:00 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:14:00 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:14:08 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_713'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_713`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_713'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_713`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_713`;","parameters":{}}}
+2026-12-08 16:14:08 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_713'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_713`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_713'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_713`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_713`;","parameters":{}}}
+2026-12-08 16:14:27 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 16:14:27 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 16:14:27 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 16:14:27 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:14:27 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:14:27 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 16:14:27 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 16:14:27 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 16:14:27 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 16:14:27 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 16:14:27 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 16:14:27 [info]: ✓ Campaign send worker started
+2026-12-08 16:14:27 [info]: ✓ Telegram inbound worker started
+2026-12-08 16:14:27 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 16:14:27 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:14:27 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 16:14:32 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":1}
+2026-12-08 16:14:33 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"greeting","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.81,"latencyMs":1141}
+2026-12-08 16:14:36 [info]: Ingested inbound email {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","count":1}
+2026-12-08 16:14:51 [info]: Platform email not configured — logging instead of sending {"to":"niv@gmail.com","subject":"A new lead was assigned to you","text":"Zivvy was created automatically and assigned to you."}
+2026-12-08 16:14:51 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"a8eedf1e-5fb0-4994-bf2c-8f3364f7185f","intent":"need_more_information","sentiment":"neutral","leadId":"652c20c5-4be9-4397-9192-3b54c704c009","isNewLead":true}
+2026-12-08 16:16:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:18:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:20:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:22:07 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:28:10 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:29:09 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:29:17 [info]: ✓ Redis connected
+2026-12-08 16:29:17 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:29:17 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:29:33 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 16:29:33 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 16:29:33 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 16:29:33 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:29:33 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:29:33 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 16:29:33 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 16:29:33 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 16:29:33 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 16:29:33 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 16:29:33 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 16:30:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:30:13 [info]: Socket connected: NJuHBnD2b_63wU-QAAAB
+2026-12-08 16:30:16 [info]: Socket disconnected: NJuHBnD2b_63wU-QAAAB
+2026-12-08 16:30:17 [info]: Socket connected: kpJNKPx1rDvXBmQJAAAD
+2026-12-08 16:32:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:34:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:36:06 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:36:45 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257204}
+2026-12-08 16:36:46 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"spam","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 16:36:55 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.75,"latencyMs":10547}
+2026-12-08 16:36:56 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":19}
+2026-12-08 16:37:15 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257205}
+2026-12-08 16:37:16 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"interested","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 16:37:27 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.75,"latencyMs":12221}
+2026-12-08 16:37:28 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":21}
+2026-12-08 16:37:44 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257206}
+2026-12-08 16:37:46 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.69,"latencyMs":2209}
+2026-12-08 16:37:47 [info]: Conversation escalated to human agent {"conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336"}
+2026-12-08 16:37:47 [info]: Workflow triggered {"workflowId":"8e622fa3-c8f5-439e-996b-72be4e3d75df","trigger":"low_confidence"}
+2026-12-08 16:37:47 [warn]: Unknown workflow action type {"type":"escalate_to_agent"}
+2026-12-08 16:37:47 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":23}
+2026-12-08 16:37:51 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"interested","sentiment":"positive","leadId":null,"isNewLead":false}
+2026-12-08 16:38:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:40:11 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:42:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:44:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:45:23 [info]: Telegram webhook accepted {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","mode":"queued","updateId":238257207}
+2026-12-08 16:45:24 [info]: CRM AI pipeline completed {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336","intent":"need_more_information","sentiment":"neutral","leadId":null,"isNewLead":false}
+2026-12-08 16:45:24 [info]: AI resolution generated (Gemini RAG) {"organizationId":"554bcb45-634c-431e-9ffc-0bad15f62d8a","intent":"unknown","model":"gemini-3.5-flash-lite","chunksRetrieved":5,"confidenceScore":0.67,"latencyMs":1194}
+2026-12-08 16:45:25 [info]: Conversation escalated to human agent {"conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336"}
+2026-12-08 16:45:25 [info]: Workflow triggered {"workflowId":"8e622fa3-c8f5-439e-996b-72be4e3d75df","trigger":"low_confidence"}
+2026-12-08 16:45:25 [warn]: Unknown workflow action type {"type":"escalate_to_agent"}
+2026-12-08 16:45:25 [info]: Telegram inbound message processed {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","chatId":5957304355,"telegramMessageId":25}
+2026-12-08 16:46:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:48:08 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:52:08 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:52:34 [info]: ✓ Redis connected
+2026-12-08 16:52:08 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:52:34 [info]: ✓ Redis connected
+2026-12-08 16:52:07 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:52:34 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:52:34 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:52:34 [info]: ✓ Redis connected
+2026-12-08 16:52:34 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:52:34 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:52:34 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:52:34 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:52:44 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_721'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_721`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_721'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_721`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_721`;","parameters":{}}}
+2026-12-08 16:52:44 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_721'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_721`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_721'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_721`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_721`;","parameters":{}}}
+2026-12-08 16:53:01 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 16:53:01 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 16:53:01 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 16:53:01 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:53:01 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:53:01 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 16:53:01 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 16:53:01 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 16:53:01 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 16:53:01 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 16:53:01 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 16:53:01 [info]: ✓ Campaign send worker started
+2026-12-08 16:53:01 [info]: ✓ Telegram inbound worker started
+2026-12-08 16:53:01 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 16:53:02 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:53:02 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 16:53:07 [info]: Prepared Instagram-compatible JPEG copy {"origW":2000,"origH":400,"targetW":1080,"targetH":566,"filename":"ig-prepared-bd5f735df1ab.jpg"}
+2026-12-08 16:53:07 [warn]: Cloudinary upload fallback failed, falling back to PUBLIC_BASE_URL {"error":"[object Object]"}
+2026-12-08 16:53:27 [error]: Error: Instagram access token was encrypted with an incompatible legacy key and requires reconnection in Social Accounts.
+    at decryptToken (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\meta\metaGraph.service.ts:91:11)
+    at refreshInstagramLongLivedToken (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\meta\metaGraph.service.ts:192:17)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmSocialAccounts.routes.ts:348:61
+    at processTicksAndRejections (node:internal/process/task_queues:104:5) {"method":"POST","path":"/api/smm/social-accounts/31/refresh"}
+2026-12-08 16:54:01 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:54:23 [info]: ✓ Redis connected
+2026-12-08 16:54:01 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:54:23 [info]: ✓ Redis connected
+2026-12-08 16:54:23 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:54:23 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:54:02 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 16:54:23 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:54:23 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:54:23 [info]: ✓ Redis connected
+2026-12-08 16:54:23 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 16:54:23 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:54:30 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_725'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_725`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_725'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_725`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_725`;","parameters":{}}}
+2026-12-08 16:54:30 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_725'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_725`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_725'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_725`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_725`;","parameters":{}}}
+2026-12-08 16:54:47 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 16:54:47 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 16:54:47 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 16:54:47 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 16:54:47 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:54:47 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 16:54:47 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 16:54:47 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 16:54:47 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 16:54:47 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 16:54:48 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 16:54:48 [info]: ✓ Campaign send worker started
+2026-12-08 16:54:48 [info]: ✓ Telegram inbound worker started
+2026-12-08 16:54:48 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 16:54:48 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 16:54:48 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 16:54:52 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:54:54 [warn]: Instagram access token was encrypted with an incompatible legacy key and requires reconnection in Social Accounts. {"method":"POST","path":"/api/smm/social-accounts/31/refresh"}
+2026-12-08 16:56:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:57:09 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-08 16:58:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 16:58:15 [info]: Socket connected: JIpSBMgvEkG0SxetAAAB
+2026-12-08 16:58:20 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-08 17:00:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:05:02 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:06:10 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:08:07 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:10:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:12:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:13:49 [info]: Socket disconnected: JIpSBMgvEkG0SxetAAAB
+2026-12-08 17:20:16 [info]: Socket connected: 3BWYC3a-GxvZUwpXAAAD
+2026-12-08 17:22:05 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3800,"reason":"system-or-noreply-sender"}
+2026-12-08 17:22:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:24:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:25:00 [info]: Platform email not configured — logging instead of sending {"to":"niv@gmail.com","subject":"A conversation is waiting on a reply","text":"A customer conversation has had no agent response in over 30 minutes."}
+2026-12-08 17:25:00 [info]: Follow-up rule fired for stale escalation {"conversationId":"b0a8a728-930d-455d-95a2-efc90a31a336"}
+2026-12-08 17:26:15 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:28:54 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 17:29:12 [info]: ✓ Redis connected
+2026-12-08 17:28:54 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 17:29:12 [info]: ✓ Redis connected
+2026-12-08 17:28:54 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 17:29:12 [info]: ✓ Redis connected
+2026-12-08 17:29:12 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 17:29:12 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 17:29:12 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 17:29:12 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:29:12 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:29:12 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:29:21 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_729'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_729`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_729'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_729`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_729`;","parameters":{}}}
+2026-12-08 17:29:22 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_730'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_730`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_730'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_730`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_730`;","parameters":{}}}
+2026-12-08 17:29:41 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 17:29:41 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 17:29:41 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 17:29:41 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:29:41 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 17:29:41 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 17:29:41 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 17:29:41 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 17:29:41 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 17:29:41 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 17:29:41 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 17:29:41 [info]: ✓ Campaign send worker started
+2026-12-08 17:29:41 [info]: ✓ Telegram inbound worker started
+2026-12-08 17:29:41 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 17:29:41 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 17:29:41 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 17:29:46 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:30:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:30:19 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-08 17:30:21 [warn]: Instagram token validation failed: Failed to decode [code=190, trace=APNb-URDyBC5NMOIpKUnRnx] {"method":"PUT","path":"/api/smm/social-accounts/31"}
+2026-12-08 17:32:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:32:57 [info]: Socket connected: BmkPoWvwAqpCb7yUAAAB
+2026-12-08 17:34:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:34:08 [error]: Error: Instagram access token was encrypted with an incompatible legacy key and requires reconnection in Social Accounts.
+    at decryptToken (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\meta\metaGraph.service.ts:91:11)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmAnalyticsBilling.routes.ts:179:33
+    at processTicksAndRejections (node:internal/process/task_queues:104:5) {"method":"POST","path":"/api/smm/analytics/sync"}
+2026-12-08 17:34:08 [error]: Error: Instagram access token was encrypted with an incompatible legacy key and requires reconnection in Social Accounts.
+    at decryptToken (C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\integrations\meta\metaGraph.service.ts:91:11)
+    at C:\Users\NIVETHA\Documents\Aminoid intern\project 1\smm_ar\backend\src\modules\social-media\routes\smmAnalyticsBilling.routes.ts:179:33
+    at processTicksAndRejections (node:internal/process/task_queues:104:5) {"method":"POST","path":"/api/smm/analytics/sync"}
+2026-12-08 17:35:06 [warn]: SMM Gemini generation attempt failed, trying fallback {"model":"gemini-3.5-flash","error":"{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+2026-12-08 17:36:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:38:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:40:08 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:42:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:44:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:46:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:48:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:50:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:51:57 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 17:51:57 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 17:51:57 [info]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-08 17:52:12 [info]: ✓ Redis connected
+2026-12-08 17:52:12 [info]: ✓ Redis connected
+2026-12-08 17:52:12 [info]: ✓ Redis connected
+2026-12-08 17:52:12 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 17:52:12 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 17:52:12 [info]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-08 17:52:12 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:52:12 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:52:12 [info]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:52:19 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_733'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_733`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_733'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_733`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_733`;","parameters":{}}}
+2026-12-08 17:52:20 [error]: Database connection failed: See the full error below for details. {"error":{"name":"SequelizeDatabaseError","parent":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_733'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_733`;"},"original":{"code":"ER_CANT_DROP_FIELD_OR_KEY","errno":1091,"sqlState":"42000","sqlMessage":"Can't DROP 'users_ibfk_733'; check that column/key exists","sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_733`;"},"sql":"ALTER TABLE `users` DROP FOREIGN KEY `users_ibfk_733`;","parameters":{}}}
+2026-12-08 17:52:36 [info]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-08 17:52:36 [info]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-08 17:52:36 [info]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-08 17:52:36 [info]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-08 17:52:36 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 17:52:36 [info]: Email poller scheduled every 2 minute(s)
+2026-12-08 17:52:36 [info]: SLA monitor scheduled every 5 minute(s)
+2026-12-08 17:52:36 [info]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-08 17:52:36 [info]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-08 17:52:36 [info]: SMM scheduled post runner started (every 1 minute + startup recovery)
+2026-12-08 17:52:36 [info]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-08 17:52:36 [info]: ✓ Campaign send worker started
+2026-12-08 17:52:36 [info]: ✓ Telegram inbound worker started
+2026-12-08 17:52:36 [info]: ✓ Server started on port 8000 [development]
+2026-12-08 17:52:36 [info]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-08 17:52:36 [info]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
+2026-12-08 17:52:40 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:54:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 17:56:05 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:03:11 [warn]: Invalid or expired token {"method":"GET","path":"/api/smm/scheduler/posts"}
+2026-12-08 18:03:11 [warn]: Invalid or expired token {"method":"GET","path":"/api/smm/scheduler/optimal-slots?platform=instagram&count=4"}
+2026-12-08 18:04:06 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:06:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:08:13 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:10:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:12:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:14:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:16:04 [info]: Skipping inbound IMAP email (loop/automated guard) {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","uid":3801,"reason":"system-or-noreply-sender"}
+2026-12-08 18:16:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:18:12 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:20:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:22:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:24:03 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:26:04 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}
+2026-12-08 18:28:08 [info]: IMAP poll succeeded {"botId":"63630de0-6a48-4495-bc0e-da2190e26e57","source":"smtp_accounts","host":"imap.gmail.com","fetched":0}

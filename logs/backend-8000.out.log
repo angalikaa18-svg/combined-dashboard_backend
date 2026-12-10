@@ -1,0 +1,30 @@
+[env] Resolved database configuration: {
+  dialect: 'mysql',
+  host: 'localhost',
+  port: 3306,
+  database: 'aminoid_unified_db',
+  user: 'root',
+  passwordSet: true,
+  passwordLength: 4,
+  envFileLoaded: true,
+  envFilePath: 'C:\\Users\\NIVETHA\\Documents\\Aminoid intern\\project 1\\smm_ar\\backend\\.env'
+}
+2026-12-07 16:45:29 [[32minfo[39m]: Initializing unified Sequelize connection {"dialect":"mysql","host":"localhost","port":3306,"database":"aminoid_unified_db","user":"root","pool":{"max":10,"min":0}}
+2026-12-07 16:45:42 [[32minfo[39m]: ✓ Redis connected
+2026-12-07 16:45:42 [[32minfo[39m]: ✓ Unified database "aminoid_unified_db" ready
+2026-12-07 16:45:42 [[32minfo[39m]: ✓ Connected to MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:46:00 [[32minfo[39m]: ✓ Database schema synchronized {"mode":"fast","tables":73}
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Tenant defaults created (department, team, roles, settings, workflow) for org 44688399-3fe5-47bc-a651-a3cd3ef543ab
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Seed data completed (super admin, organization, roles, settings, departments, plans)
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ SMM module connected to unified MySQL (localhost:3306/aminoid_unified_db)
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:46:01 [[32minfo[39m]: Email poller scheduled every 2 minute(s)
+2026-12-07 16:46:01 [[32minfo[39m]: SLA monitor scheduled every 5 minute(s)
+2026-12-07 16:46:01 [[32minfo[39m]: Follow-up (no_agent_reply) monitor scheduled every 5 minutes
+2026-12-07 16:46:01 [[32minfo[39m]: Ticket auto-close scheduled every 60 minute(s)
+2026-12-07 16:46:01 [[32minfo[39m]: SMM scheduled post runner started (every 1 minute)
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Cross-service orchestration bridge connected to Redis (Pub/Sub + Streams)
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Campaign send worker started
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Server started on port 8000 [development]
+2026-12-07 16:46:01 [[32minfo[39m]: ✓ Qdrant collection verified {"collection":"kb_chunks_gemini","dimensions":768,"distance":"Cosine"}
+2026-12-07 16:46:01 [[32minfo[39m]: MySQL -> Qdrant (Gemini) embedding sync completed {"total":14,"alreadyIndexed":14,"migrated":0,"regenerated":0,"failed":0}
