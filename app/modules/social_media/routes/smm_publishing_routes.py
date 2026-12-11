@@ -11,6 +11,7 @@ from app.integrations.gemini_rag import generate_gemini_reply
 from app.models.smm import (
     Analytics,
     AutonomousPost,
+    BrandProfile,
     BusinessSchedule,
     CollectionMedia,
     Content,
@@ -50,7 +51,9 @@ def _to_dict(obj: Any, exclude: set[str] | None = None) -> dict[str, Any]:
 
 
 @router.get("/social-accounts")
+@router.get("/social-accounts/")
 @router.get("/social/accounts")
+@router.get("/social/accounts/")
 def list_social_accounts(ctx: tuple[int, int] = Depends(get_smm_context), db: Session = Depends(get_db)):
     _, org_id = ctx
     rows = (
@@ -63,7 +66,9 @@ def list_social_accounts(ctx: tuple[int, int] = Depends(get_smm_context), db: Se
 
 
 @router.post("/social-accounts")
+@router.post("/social-accounts/")
 @router.post("/social/accounts")
+@router.post("/social/accounts/")
 def connect_social_account(
     payload: dict[str, Any],
     ctx: tuple[int, int] = Depends(get_smm_context),
@@ -316,38 +321,95 @@ def list_scheduled_posts(ctx: tuple[int, int] = Depends(get_smm_context), db: Se
 @router.post("/scheduler/posts")
 def create_scheduled_post(
     payload: dict[str, Any],
+    publish_now: bool = Query(False),
     ctx: tuple[int, int] = Depends(get_smm_context),
     db: Session = Depends(get_db),
 ):
     user_id, org_id = ctx
-    platform = (payload.get("platform") or "instagram").lower().strip()
-    if platform not in SUPPORTED_PLATFORMS:
-        raise HTTPException(status_code=400, detail="Supported platforms: instagram, facebook, youtube")
     sched_raw = payload.get("scheduled_time") or payload.get("scheduledTime")
     sched_dt = (
         datetime.fromisoformat(str(sched_raw).replace("Z", "+00:00"))
         if sched_raw
         else datetime.now(timezone.utc)
     )
-    post = ScheduledPost(
-        organization_id=org_id,
-        user_id=user_id,
-        social_account_id=int(payload.get("social_account_id") or payload.get("socialAccountId")),
-        platform=(payload.get("platform") or "instagram").lower(),
-        title=payload.get("title"),
-        caption=payload.get("caption"),
-        hashtags=payload.get("hashtags", []),
-        media_asset_id=payload.get("media_asset_id") or payload.get("mediaAssetId"),
-        content_id=payload.get("content_id") or payload.get("contentId"),
-        post_format=payload.get("post_format") or "feed",
-        timezone=payload.get("timezone") or "UTC",
-        scheduled_time=sched_dt,
-        status=payload.get("status", "scheduled"),
+    raw_ids = payload.get("social_account_ids") or payload.get("socialAccountIds")
+    if isinstance(raw_ids, list) and len(raw_ids) > 0:
+        acc_ids = [int(x) for x in raw_ids if x is not None]
+    else:
+        single_id = payload.get("social_account_id") or payload.get("socialAccountId")
+        if not single_id:
+            raise HTTPException(status_code=400, detail="social_account_id or social_account_ids is required")
+        acc_ids = [int(single_id)]
+
+    accounts = (
+        db.query(SocialAccount)
+        .filter(SocialAccount.id.in_(acc_ids), SocialAccount.organization_id == org_id)
+        .all()
     )
-    db.add(post)
-    db.commit()
-    db.refresh(post)
-    return _to_dict(post)
+    acc_by_id = {a.id: a for a in accounts}
+    if not acc_by_id:
+        fallback_plat = (payload.get("platform") or "instagram").lower().strip()
+        if fallback_plat not in SUPPORTED_PLATFORMS:
+            raise HTTPException(status_code=400, detail="Supported platforms: instagram, facebook, youtube")
+        raise HTTPException(status_code=404, detail="No matching connected social accounts found for this organization")
+
+    created_posts: list[ScheduledPost] = []
+    results: list[dict[str, Any]] = []
+    req_status = "publishing" if publish_now else (payload.get("status") or "scheduled")
+
+    for aid in acc_ids:
+        acc = acc_by_id.get(aid)
+        if not acc:
+            continue
+        plat = (acc.platform or payload.get("platform") or "instagram").lower().strip()
+        if plat not in SUPPORTED_PLATFORMS:
+            raise HTTPException(status_code=400, detail="Supported platforms: instagram, facebook, youtube")
+        post = ScheduledPost(
+            organization_id=org_id,
+            user_id=user_id,
+            social_account_id=acc.id,
+            platform=plat,
+            title=payload.get("title"),
+            caption=payload.get("caption"),
+            hashtags=payload.get("hashtags", []),
+            internal_tags=payload.get("internal_tags"),
+            media_asset_id=payload.get("media_asset_id") or payload.get("mediaAssetId"),
+            content_id=payload.get("content_id") or payload.get("contentId"),
+            post_format=payload.get("post_format") or "feed",
+            timezone=payload.get("timezone") or "UTC",
+            scheduled_time=sched_dt,
+            status=req_status,
+        )
+        db.add(post)
+        db.commit()
+        db.refresh(post)
+        created_posts.append(post)
+
+        if publish_now:
+            pub_res = publish_scheduled_post(db, post)
+            db.refresh(post)
+            results.append({
+                "account": {"id": acc.id, "platform": acc.platform, "account_name": acc.account_name},
+                "platform": acc.platform,
+                "account_name": acc.account_name,
+                "status": "published" if pub_res.get("ok") else "failed",
+                "result": {"success": bool(pub_res.get("ok")), "status": post.status, "platformPostId": pub_res.get("platformPostId"), "error": pub_res.get("error")},
+            })
+        else:
+            results.append({
+                "account": {"id": acc.id, "platform": acc.platform, "account_name": acc.account_name},
+                "platform": acc.platform,
+                "account_name": acc.account_name,
+                "status": post.status,
+                "result": _to_dict(post),
+            })
+
+    if not created_posts:
+        raise HTTPException(status_code=400, detail="No valid social accounts selected")
+
+    primary = _to_dict(created_posts[0])
+    primary["publish_metadata"] = {"results": results}
+    return primary
 
 
 @router.put("/scheduler/posts/{post_id}")
@@ -536,9 +598,20 @@ def create_business_schedule(
     db: Session = Depends(get_db),
 ):
     _, org_id = ctx
+    raw_bp_id = payload.get("brand_profile_id")
+    if raw_bp_id is not None:
+        bp = db.query(BrandProfile).filter(BrandProfile.id == int(raw_bp_id), BrandProfile.organization_id == org_id).first()
+        if not bp:
+            raise HTTPException(status_code=404, detail="Brand profile not found for organization")
+        bp_id = bp.id
+    else:
+        bp = db.query(BrandProfile).filter(BrandProfile.organization_id == org_id).order_by(BrandProfile.id.asc()).first()
+        if not bp:
+            raise HTTPException(status_code=400, detail="brand_profile_id is required; create a brand profile first")
+        bp_id = bp.id
     sched = BusinessSchedule(
         organization_id=org_id,
-        brand_profile_id=int(payload.get("brand_profile_id") or 1),
+        brand_profile_id=bp_id,
         generation_time=payload.get("generation_time", "08:00"),
         posting_time=payload.get("posting_time", "10:00"),
         timezone=payload.get("timezone", "UTC"),

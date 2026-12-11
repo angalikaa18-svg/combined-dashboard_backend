@@ -204,25 +204,195 @@ def supported_platforms():
     ]
 
 
+def _discover_social_account(
+    platform: str,
+    token: str,
+    provided_account_id: str | None = None,
+    provided_account_name: str | None = None,
+    provided_page_id: str | None = None,
+) -> dict[str, Any]:
+    """Validate token against Meta/Google API and discover account ID, name, and profile URL."""
+    ver = (settings.META_GRAPH_VERSION or "v23.0").strip()
+    plat = platform.lower().strip()
+    with httpx.Client(timeout=15.0) as client:
+        if plat == "instagram":
+            # 1) Try Facebook Login Graph API (/me/accounts -> instagram_business_account)
+            fb_pages = client.get(
+                f"https://graph.facebook.com/{ver}/me/accounts",
+                params={
+                    "fields": "id,name,access_token,instagram_business_account{id,username,name,profile_picture_url}",
+                    "access_token": token,
+                },
+            )
+            if fb_pages.status_code == 200:
+                pages = fb_pages.json().get("data") or []
+                for pg in pages:
+                    if provided_page_id and str(pg.get("id")) != str(provided_page_id):
+                        continue
+                    ig = pg.get("instagram_business_account")
+                    if ig and (not provided_account_id or str(ig.get("id")) == str(provided_account_id)):
+                        return {
+                            "account_id": str(ig["id"]),
+                            "account_name": ig.get("username") or ig.get("name") or provided_account_name or "Instagram Account",
+                            "profile_url": ig.get("profile_picture_url"),
+                            "access_token": pg.get("access_token") or token,
+                            "meta_info": {"page_id": str(pg.get("id")), "page_name": pg.get("name"), "username": ig.get("username"), "profile_picture_url": ig.get("profile_picture_url")},
+                        }
+            # 2) Direct Instagram Graph / Node lookup if user passed an IG Business ID or IG Login token
+            if provided_account_id:
+                r = client.get(
+                    f"https://graph.facebook.com/{ver}/{provided_account_id}",
+                    params={"fields": "id,username,name,profile_picture_url", "access_token": token},
+                )
+                if r.status_code == 200 and r.json().get("id"):
+                    d = r.json()
+                    return {
+                        "account_id": str(d["id"]),
+                        "account_name": d.get("username") or d.get("name") or provided_account_name or "Instagram Account",
+                        "profile_url": d.get("profile_picture_url"),
+                        "access_token": token,
+                        "meta_info": {"username": d.get("username"), "profile_picture_url": d.get("profile_picture_url")},
+                    }
+            # 3) Try Instagram Login API (graph.instagram.com/me)
+            ig_me = client.get(
+                "https://graph.instagram.com/me",
+                params={"fields": "id,username,name,account_type,profile_picture_url", "access_token": token},
+            )
+            if ig_me.status_code == 200 and ig_me.json().get("id"):
+                d = ig_me.json()
+                return {
+                    "account_id": str(d["id"]),
+                    "account_name": d.get("username") or d.get("name") or provided_account_name or "Instagram Account",
+                    "profile_url": d.get("profile_picture_url"),
+                    "access_token": token,
+                    "meta_info": {"username": d.get("username"), "account_type": d.get("account_type"), "profile_picture_url": d.get("profile_picture_url")},
+                }
+            # Extract clearest Meta error message
+            err_msg = None
+            for resp in (fb_pages, ig_me):
+                try:
+                    err_msg = (resp.json().get("error") or {}).get("message")
+                    if err_msg:
+                        break
+                except Exception:
+                    pass
+            raise HTTPException(
+                status_code=400,
+                detail=err_msg or "Could not discover an Instagram Business/Creator account from this access token. Ensure the token is valid and linked to an Instagram Professional account.",
+            )
+
+        if plat == "facebook":
+            fb_pages = client.get(
+                f"https://graph.facebook.com/{ver}/me/accounts",
+                params={"fields": "id,name,access_token,picture{url}", "access_token": token},
+            )
+            if fb_pages.status_code == 200:
+                pages = fb_pages.json().get("data") or []
+                for pg in pages:
+                    if not provided_account_id or str(pg.get("id")) == str(provided_account_id):
+                        pic = ((pg.get("picture") or {}).get("data") or {}).get("url")
+                        return {
+                            "account_id": str(pg["id"]),
+                            "account_name": pg.get("name") or provided_account_name or "Facebook Page",
+                            "profile_url": pic,
+                            "access_token": pg.get("access_token") or token,
+                            "meta_info": {"page_id": str(pg["id"]), "profile_picture_url": pic},
+                        }
+            me = client.get(f"https://graph.facebook.com/{ver}/me", params={"fields": "id,name", "access_token": token})
+            if me.status_code == 200 and me.json().get("id"):
+                d = me.json()
+                return {
+                    "account_id": str(provided_account_id or d["id"]),
+                    "account_name": d.get("name") or provided_account_name or "Facebook Page",
+                    "profile_url": None,
+                    "access_token": token,
+                    "meta_info": {},
+                }
+            err_msg = (fb_pages.json().get("error") or {}).get("message") if fb_pages.content else None
+            raise HTTPException(status_code=400, detail=err_msg or "Invalid Facebook access token")
+
+        if plat == "youtube":
+            ch = client.get(
+                "https://www.googleapis.com/youtube/v3/channels",
+                params={"part": "snippet", "mine": "true"},
+                headers={"Authorization": f"Bearer {token}"},
+            )
+            if ch.status_code == 200 and (ch.json().get("items") or []):
+                item = ch.json()["items"][0]
+                snip = item.get("snippet") or {}
+                thumb = ((snip.get("thumbnails") or {}).get("default") or {}).get("url")
+                return {
+                    "account_id": str(item["id"]),
+                    "account_name": snip.get("title") or provided_account_name or "YouTube Channel",
+                    "profile_url": thumb,
+                    "access_token": token,
+                    "meta_info": {"channel_id": str(item["id"]), "profile_picture_url": thumb},
+                }
+            if provided_account_id:
+                return {
+                    "account_id": str(provided_account_id),
+                    "account_name": provided_account_name or "YouTube Channel",
+                    "profile_url": None,
+                    "access_token": token,
+                    "meta_info": {},
+                }
+            raise HTTPException(status_code=400, detail="Invalid YouTube OAuth access token or no channel found")
+
+    raise HTTPException(status_code=400, detail="Unsupported platform")
+
+
 @router.post("/social-accounts/connect-credentials")
 def connect_credentials(payload: dict[str, Any], ctx: tuple[int, int] = Depends(get_smm_context), db: Session = Depends(get_db)):
     _, org_id = ctx
     platform = (payload.get("platform") or "").lower().strip()
     if platform not in {"instagram", "facebook", "youtube"}:
         raise HTTPException(status_code=400, detail="Unsupported platform")
-    token = payload.get("access_token") or payload.get("accessToken") or ""
+    token = (payload.get("access_token") or payload.get("accessToken") or "").strip()
     if not token:
         raise HTTPException(status_code=400, detail="access_token is required")
-    acc = SocialAccount(
-        organization_id=org_id,
-        platform=platform,
-        account_name=payload.get("account_name") or f"{platform.title()} Account",
-        account_id=str(payload.get("account_id") or ""),
-        access_token=encrypt_token(token),
-        is_connected=True,
-        brand_profile_id=payload.get("brand_profile_id"),
+    refresh_tok = (payload.get("refresh_token") or payload.get("refreshToken") or "").strip() or None
+
+    discovered = _discover_social_account(
+        platform,
+        token,
+        provided_account_id=payload.get("account_id") or payload.get("accountId"),
+        provided_account_name=payload.get("account_name") or payload.get("accountName"),
+        provided_page_id=payload.get("page_id") or payload.get("pageId"),
     )
-    db.add(acc)
+
+    acc = (
+        db.query(SocialAccount)
+        .filter(
+            SocialAccount.organization_id == org_id,
+            SocialAccount.platform == platform,
+            SocialAccount.account_id == discovered["account_id"],
+        )
+        .first()
+    )
+    if acc:
+        acc.account_name = discovered["account_name"]
+        acc.profile_url = discovered["profile_url"] or acc.profile_url
+        acc.access_token = encrypt_token(discovered["access_token"])
+        if refresh_tok:
+            acc.refresh_token = encrypt_token(refresh_tok)
+        acc.is_connected = True
+        acc.meta_info = {**(acc.meta_info or {}), **(discovered.get("meta_info") or {})}
+        if payload.get("brand_profile_id") is not None:
+            acc.brand_profile_id = payload.get("brand_profile_id")
+    else:
+        acc = SocialAccount(
+            organization_id=org_id,
+            platform=platform,
+            account_name=discovered["account_name"],
+            account_id=discovered["account_id"],
+            profile_url=discovered["profile_url"],
+            access_token=encrypt_token(discovered["access_token"]),
+            refresh_token=encrypt_token(refresh_tok) if refresh_tok else None,
+            is_connected=True,
+            brand_profile_id=payload.get("brand_profile_id"),
+            meta_info=discovered.get("meta_info") or {},
+        )
+        db.add(acc)
     db.commit()
     db.refresh(acc)
     return _d(acc, exclude={"access_token", "refresh_token"})
@@ -237,8 +407,18 @@ def verify_social_account(acc_id: int, ctx: tuple[int, int] = Depends(get_smm_co
     try:
         tok = decrypt_token(acc.access_token)
     except Exception as exc:
-        return {"success": False, "valid": False, "requires_reconnection": True, "error": str(exc)}
-    return {"success": bool(tok), "valid": bool(tok), "data": _d(acc, exclude={"access_token", "refresh_token"})}
+        acc.is_connected = False
+        db.commit()
+        return {"success": False, "valid": False, "is_connected": False, "requires_reconnection": True, "error": str(exc)}
+    if not tok:
+        return {"success": False, "valid": False, "is_connected": False, "requires_reconnection": True, "error": "Missing token"}
+    try:
+        _discover_social_account(acc.platform, tok, provided_account_id=acc.account_id, provided_account_name=acc.account_name)
+        acc.is_connected = True
+        db.commit()
+        return {"success": True, "valid": True, "is_connected": True, "data": _d(acc, exclude={"access_token", "refresh_token"})}
+    except HTTPException as exc:
+        return {"success": False, "valid": False, "is_connected": False, "requires_reconnection": True, "error": exc.detail}
 
 
 @router.post("/social-accounts/{acc_id}/refresh")
@@ -298,10 +478,35 @@ def refresh_social_account_token(acc_id: int, ctx: tuple[int, int] = Depends(get
 @router.post("/scheduler/posts/{post_id}/publish")
 @router.post("/scheduler/posts/{post_id}/retry")
 def publish_or_retry_post(post_id: int, ctx: tuple[int, int] = Depends(get_smm_context), db: Session = Depends(get_db)):
-    _, org_id = ctx
+    user_id, org_id = ctx
     post = db.query(ScheduledPost).filter(ScheduledPost.id == post_id, ScheduledPost.organization_id == org_id).first()
     if not post:
-        raise HTTPException(status_code=404, detail="Scheduled post not found")
+        content = db.query(Content).filter(Content.id == post_id, Content.organization_id == org_id).first()
+        if not content:
+            raise HTTPException(status_code=404, detail="Scheduled post or content not found")
+        plats = content.target_platforms if isinstance(content.target_platforms, list) and content.target_platforms else ["instagram"]
+        plat = str(plats[0]).lower()
+        acc = db.query(SocialAccount).filter(SocialAccount.organization_id == org_id, SocialAccount.is_connected == True, func.lower(SocialAccount.platform) == plat).first()
+        if not acc:
+            raise HTTPException(status_code=400, detail=f"No connected {plat} account found")
+        post = ScheduledPost(
+            organization_id=org_id,
+            user_id=user_id,
+            social_account_id=acc.id,
+            content_id=content.id,
+            platform=plat,
+            title=content.title,
+            caption=content.caption,
+            hashtags=content.hashtags or [],
+            media_asset_id=content.media_asset_id,
+            scheduled_time=datetime.now(timezone.utc),
+            status="publishing",
+        )
+        db.add(post)
+        db.commit()
+        db.refresh(post)
+    elif (post.status or "").lower() == "published":
+        return {"success": True, "data": _d(post), "publishResult": {"ok": True, "platformPostId": post.platform_post_id, "alreadyPublished": True}}
     res = publish_scheduled_post(db, post)
     return {"success": res["ok"], "data": _d(post), "publishResult": res}
 

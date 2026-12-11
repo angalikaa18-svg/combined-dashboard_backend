@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")
 from app.config.settings import settings  # noqa: E402
 from app.database.session import Base  # noqa: E402
 import app.models.core_ar  # noqa: E402, F401
+import app.models.smm  # noqa: E402, F401
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

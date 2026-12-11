@@ -94,13 +94,15 @@ def publish_scheduled_post(db: Session, post: ScheduledPost) -> dict[str, Any]:
         asset = db.query(MediaAsset).filter(MediaAsset.id == post.media_asset_id).first()
         if asset:
             media_url = resolve_public_media_url(asset.file_url)
+            local_root = Path(__file__).resolve().parents[4]
+            local_rel = asset.file_url.lstrip("/") if asset.file_url else ""
+            local_file = (local_root / local_rel) if local_rel else None
             if asset.media_type and "video" in asset.media_type.lower():
                 media_type = "video"
-            elif media_url.startswith("/") or os.path.exists(asset.file_url):
-                if post.platform.lower() == "instagram" and os.path.exists(asset.file_url):
-                    prepared = prepare_instagram_image(asset.file_url)
-                    if prepared:
-                        media_url = prepared
+            elif post.platform.lower() == "instagram" and local_file and local_file.exists():
+                prepared = prepare_instagram_image(str(local_file))
+                if prepared:
+                    media_url = prepared
 
     caption = _compose_caption(post)
     platform = post.platform.lower()
@@ -150,7 +152,13 @@ def publish_scheduled_post(db: Session, post: ScheduledPost) -> dict[str, Any]:
                     raise ValueError(result.get("error", {}).get("message", str(result)))
 
             elif platform == "facebook":
-                if media_url and media_url.startswith("http"):
+                if media_url and media_url.startswith("http") and media_type == "video":
+                    resp = client.post(
+                        f"{_graph_base()}/{account.account_id}/videos",
+                        data={"file_url": media_url, "description": caption, "access_token": token},
+                        timeout=120.0,
+                    )
+                elif media_url and media_url.startswith("http"):
                     resp = client.post(
                         f"{_graph_base()}/{account.account_id}/photos",
                         data={"url": media_url, "caption": caption, "access_token": token},

@@ -169,6 +169,27 @@ def list_smm_campaigns(ctx: tuple[int, int] = Depends(get_smm_context), db: Sess
     return [_to_dict(r) for r in rows]
 
 
+def _resolve_brand_profile_id(db: Session, org_id: int, raw_id: Any) -> int:
+    if raw_id is not None:
+        bp = (
+            db.query(BrandProfile)
+            .filter(BrandProfile.id == int(raw_id), BrandProfile.organization_id == org_id)
+            .first()
+        )
+        if not bp:
+            raise HTTPException(status_code=404, detail="Brand profile not found for organization")
+        return bp.id
+    bp = (
+        db.query(BrandProfile)
+        .filter(BrandProfile.organization_id == org_id)
+        .order_by(BrandProfile.id.asc())
+        .first()
+    )
+    if not bp:
+        raise HTTPException(status_code=400, detail="brand_profile_id is required; create a brand profile first")
+    return bp.id
+
+
 @router.post("/campaigns")
 def create_smm_campaign(
     payload: dict[str, Any],
@@ -176,12 +197,13 @@ def create_smm_campaign(
     db: Session = Depends(get_db),
 ):
     _, org_id = ctx
+    brand_profile_id = _resolve_brand_profile_id(db, org_id, payload.get("brand_profile_id"))
     c = SmmCampaign(
         organization_id=org_id,
         title=payload.get("title", "Campaign"),
         objective=payload.get("objective"),
         status=payload.get("status", "draft"),
-        brand_profile_id=payload.get("brand_profile_id"),
+        brand_profile_id=brand_profile_id,
         tags=payload.get("tags"),
     )
     db.add(c)
@@ -204,6 +226,7 @@ def create_content(
     db: Session = Depends(get_db),
 ):
     user_id, org_id = ctx
+    brand_profile_id = _resolve_brand_profile_id(db, org_id, payload.get("brand_profile_id"))
     caption = payload.get("caption") or ""
     c = Content(
         organization_id=org_id,
@@ -213,7 +236,8 @@ def create_content(
         hashtags=payload.get("hashtags", []),
         target_platforms=payload.get("target_platforms", ["instagram"]),
         status=payload.get("status", "draft"),
-        brand_profile_id=payload.get("brand_profile_id"),
+        meta_info=payload.get("meta_info") or {},
+        brand_profile_id=brand_profile_id,
         campaign_id=payload.get("campaign_id"),
         media_asset_id=payload.get("media_asset_id"),
         sha256_hash=hashlib.sha256(caption.encode("utf-8")).hexdigest() if caption else None,
@@ -238,11 +262,25 @@ def delete_content(content_id: int, ctx: tuple[int, int] = Depends(get_smm_conte
 # ---------------- Media, Categories, Collections ----------------
 
 
+def _resolve_media_dict(r: MediaAsset) -> dict[str, Any]:
+    d = _to_dict(r)
+    url = str(d.get("file_url") or "")
+    if "res.cloudinary.com" in url:
+        fname = (r.file_name or "").strip()
+        base_uploads = Path(__file__).resolve().parents[4] / "uploads" / "smm"
+        for sub, prefix in [("", "/uploads/smm"), ("ai_images", "/uploads/smm/ai_images"), ("ai_videos", "/uploads/smm/ai_videos")]:
+            cand_dir = base_uploads / sub if sub else base_uploads
+            if fname and (cand_dir / fname).exists():
+                d["file_url"] = f"{prefix}/{fname}"
+                break
+    return d
+
+
 @router.get("/media")
 def list_media(ctx: tuple[int, int] = Depends(get_smm_context), db: Session = Depends(get_db)):
     _, org_id = ctx
     rows = db.query(MediaAsset).filter(MediaAsset.organization_id == org_id).order_by(desc(MediaAsset.created_at)).all()
-    return [_to_dict(r) for r in rows]
+    return [_resolve_media_dict(r) for r in rows]
 
 
 @router.post("/media/upload")
@@ -270,6 +308,9 @@ async def upload_media(
         media_type=mtype,
         sha256_hash=digest,
         validation_status="passed",
+        quality_score=100.0,
+        meta_info={},
+        tags=[],
     )
     db.add(asset)
     db.commit()

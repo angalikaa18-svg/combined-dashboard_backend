@@ -959,33 +959,30 @@ def typed_analytics_report(
             did = user_dept.get(t.assigned_agent_id) if t.assigned_agent_id else None
             dname = dept_map.get(did, "Unassigned") if did else "Unassigned"
             by_dept[dname] = by_dept.get(dname, 0) + 1
-            end_ts = t.resolved_at or t.closed_at
+            end_ts = t.updated_at if t.status in ("resolved", "closed") else None
             if end_ts and t.created_at:
                 res_hours.append(max(0.0, (end_ts - t.created_at).total_seconds() / 3600.0))
-        data = {
+        report_payload: Any = {
             "totalTickets": len(rows),
             "avgResolutionTimeHours": round(sum(res_hours) / len(res_hours), 1) if res_hours else None,
             "byStatus": by_status,
             "byPriority": by_priority,
             "byDepartment": by_dept,
-            "periodStart": since.date().isoformat(),
-            "periodEnd": now.date().isoformat(),
         }
-        return {"success": True, "data": data}
-    if rt == "sla":
+    elif rt == "sla":
         rows = db.query(Ticket).filter(Ticket.organization_id == org_id, Ticket.created_at >= since, Ticket.sla_due_at != None).all()
         total = len(rows)
         breaches_by_priority: dict[str, int] = {}
         breached = 0
         for t in rows:
             due = t.sla_due_at.replace(tzinfo=timezone.utc) if t.sla_due_at.tzinfo is None else t.sla_due_at
-            comp = (t.resolved_at or t.closed_at or now)
+            comp = (t.updated_at if t.status in ("resolved", "closed") and t.updated_at else now)
             comp = comp.replace(tzinfo=timezone.utc) if comp.tzinfo is None else comp
             if comp > due:
                 breached += 1
                 breaches_by_priority[t.priority] = breaches_by_priority.get(t.priority, 0) + 1
         met = max(0, total - breached)
-        data = {
+        report_payload = {
             "totalTickets": total,
             "totalTicketsWithSla": total,
             "slaMet": met,
@@ -993,11 +990,8 @@ def typed_analytics_report(
             "breachedCount": breached,
             "complianceRate": round((met / total) * 100, 1) if total > 0 else 100.0,
             "breachesByPriority": breaches_by_priority,
-            "periodStart": since.date().isoformat(),
-            "periodEnd": now.date().isoformat(),
         }
-        return {"success": True, "data": data}
-    if rt == "channels":
+    elif rt == "channels":
         convs = db.query(Conversation).filter(Conversation.organization_id == org_id, Conversation.created_at >= since).all()
         camp_stats = _channel_campaign_stats(db, org_id, since)
         channels_out = []
@@ -1012,8 +1006,20 @@ def typed_analytics_report(
                 "avgResponseTimeMinutes": _compute_avg_response_minutes(db, org_id, since, ch),
                 **cs,
             })
-        return {"success": True, "data": channels_out}
-    raise HTTPException(status_code=404, detail=f"Unknown report type: {report_type}")
+        report_payload = channels_out
+    else:
+        raise HTTPException(status_code=404, detail=f"Unknown report type: {report_type}")
+
+    return {
+        "success": True,
+        "data": {
+            "type": rt,
+            "period": period,
+            "periodStart": since.date().isoformat(),
+            "periodEnd": now.date().isoformat(),
+            "report": report_payload,
+        },
+    }
 
 
 @router.get("/analytics/reports/{report_type}/export/{fmt}")
@@ -1024,7 +1030,7 @@ def export_typed_analytics_report(
     auth: AuthContext = Depends(get_current_auth),
     db: Session = Depends(get_db),
 ):
-    res = typed_analytics_report(report_type, period, auth, db)["data"]
+    res = typed_analytics_report(report_type, period, auth, db)["data"]["report"]
     rows: list[tuple[str, str]] = []
     if report_type.lower() == "channels":
         for ch in (res if isinstance(res, list) else res.get("channels", [])):

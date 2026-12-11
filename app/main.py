@@ -101,7 +101,7 @@ fastapi_app.include_router(smm_core_router, prefix="/api/smm")
 fastapi_app.include_router(smm_publishing_router, prefix="/api/smm")
 fastapi_app.include_router(smm_parity_router, prefix="/api/smm")
 
-uploads_dir = Path(__file__).resolve().parents[2] / "uploads"
+uploads_dir = Path(__file__).resolve().parents[1] / "uploads"
 uploads_dir.mkdir(parents=True, exist_ok=True)
 fastapi_app.mount("/uploads", StaticFiles(directory=str(uploads_dir)), name="uploads")
 fastapi_app.include_router(ar_webhook_router, prefix="/api/v1/webhooks")
